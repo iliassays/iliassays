@@ -1,6 +1,6 @@
 # Hi, I'm Ilias Hossain 👋
 
-### Senior Software Engineer & Architect | 15+ Years | AI Engineering · LLMs · RAG · Agents | TypeScript · Python · AWS | Climate Tech
+### Senior Software Engineer & Architect | 15+ Years | AI Engineering · LLMs · RAG · Agents | TypeScript · Python · AWS
 
 Senior Software Engineer and Architect with 15+ years of experience building scalable, real-time platforms for **BT, Trustpilot and Henkel**, and for climate-tech and proptech scale-ups. My core strength is data-heavy backend systems that have to be fast and correct: event-driven services, real-time IoT pipelines, and analytics layers that answer in under a second over millions of rows.
 
